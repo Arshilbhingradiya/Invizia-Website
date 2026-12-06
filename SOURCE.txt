@@ -1,0 +1,1 @@
+Generated from whatsapp_automation/views/website_templates.xml and whatsapp_automation/static/src/css/invizia_website.css in the user-provided ZIP.

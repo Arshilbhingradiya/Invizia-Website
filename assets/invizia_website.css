@@ -1,0 +1,134 @@
+/* Invizia public website */
+.invizia-site {
+    --iv-purple: #281744;
+    --iv-purple-deep: #1c1030;
+    --iv-purple-soft: #f5f0fa;
+    --iv-gold: #d5b477;
+    --iv-ink: #241b30;
+    --iv-muted: #756d7e;
+    color: var(--iv-ink);
+    font-family: "Inter", "Poppins", sans-serif;
+}
+.invizia-site a { text-decoration: none; }
+.invizia-hero {
+    position: relative; overflow: hidden; color: #fff;
+    background: radial-gradient(circle at 78% 42%, #49305f 0, transparent 30%), linear-gradient(120deg, #1c102d, #302047 62%, #211431);
+    padding: 22px 0 0;
+}
+.invizia-nav { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:12px 0 30px; border-bottom:1px solid rgba(255,255,255,.13); }
+.invizia-brand { display:inline-flex; align-items:center; gap:10px; color:inherit; font-size:25px; font-weight:700; letter-spacing:-1.2px; }
+.invizia-brand:hover { color:inherit; }
+.invizia-brand-mark { display:inline-grid; place-items:center; width:34px; height:34px; border:1px solid var(--iv-gold); border-radius:11px 11px 11px 3px; color:var(--iv-gold); font-family:Georgia,serif; font-size:22px; }
+.invizia-nav-links { display:flex; gap:30px; }
+.invizia-nav-links a { color:rgba(255,255,255,.78); font-size:13px; }
+.invizia-nav-links a:hover, .invizia-text-link:hover { color:var(--iv-gold); }
+.invizia-nav-cta { color:#fff; border:1px solid rgba(213,180,119,.7); padding:11px 17px; border-radius:4px; font-size:13px; }
+.invizia-nav-cta span, .invizia-button span { margin-left:12px; color:var(--iv-gold); }
+.invizia-hero-row { min-height:570px; padding:75px 0 65px; }
+.invizia-eyebrow { color:var(--iv-gold); font-size:10px; font-weight:700; letter-spacing:2.3px; margin-bottom:22px; }
+.invizia-eyebrow > span { display:inline-block; width:22px; height:1px; background:var(--iv-gold); vertical-align:middle; margin-right:9px; }
+.invizia-hero h1 { color:#fff; font-family:Georgia,serif; font-size:clamp(46px,6vw,76px); line-height:1.05; letter-spacing:-2px; margin:0 0 24px; }
+.invizia-hero h1 em, .invizia-site h2 em { color:var(--iv-gold); font-weight:400; }
+.invizia-hero-copy { max-width:510px; color:rgba(255,255,255,.72); font-size:16px; line-height:1.9; }
+.invizia-hero-actions { display:flex; align-items:center; gap:27px; margin-top:32px; flex-wrap:wrap; }
+.invizia-button { display:inline-block; padding:15px 22px; border-radius:4px; font-size:13px; font-weight:700; transition:transform .2s ease, box-shadow .2s ease; }
+.invizia-button:hover { transform:translateY(-2px); }
+.invizia-button-gold { color:#251832; background:var(--iv-gold); box-shadow:0 9px 25px rgba(0,0,0,.18); }
+.invizia-button-gold:hover { color:#251832; }
+.invizia-button-gold span { color:#251832; }
+.invizia-text-link { color:#fff; font-size:13px; }
+.invizia-text-link span { color:var(--iv-gold); margin-left:8px; }
+.invizia-proofline { margin-top:44px; color:rgba(255,255,255,.55); font-size:11px; letter-spacing:.3px; }
+.invizia-proof-icon { color:var(--iv-gold); margin-right:8px; }
+.invizia-visual { min-height:410px; display:grid; place-items:center; position:relative; }
+.invizia-orbit { position:absolute; border:1px solid rgba(213,180,119,.18); border-radius:50%; width:390px; height:390px; }
+.invizia-orbit-two { width:320px; height:320px; border-style:dashed; }
+.invizia-invite-card { z-index:1; width:250px; min-height:330px; padding:35px 22px; text-align:center; color:#3b294b; background:linear-gradient(145deg,#fffdf8,#f0e7d7); box-shadow:0 24px 65px rgba(0,0,0,.32); transform:rotate(3deg); border:7px solid rgba(255,255,255,.5); outline:1px solid rgba(213,180,119,.7); outline-offset:-14px; }
+.invizia-card-top,.invizia-card-small { font-size:8px; letter-spacing:2px; color:#9c8052; }
+.invizia-card-flower { margin:22px 0 12px; font-size:34px; color:#b58e53; }
+.invizia-card-title { font-family:Georgia,serif; font-size:35px; line-height:1.08; }
+.invizia-card-title i { color:#9d7845; }
+.invizia-card-rule { width:50px; height:1px; background:#c6a66e; margin:22px auto; }
+.invizia-float-tag { position:absolute; z-index:2; padding:12px 15px; color:#fff; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18); backdrop-filter:blur(10px); border-radius:5px; font-size:11px; box-shadow:0 10px 30px rgba(0,0,0,.12); }
+.invizia-float-tag span { color:var(--iv-gold); margin-right:7px; }
+.invizia-tag-top { top:62px; right:0; }
+.invizia-tag-bottom { bottom:56px; left:0; }
+.invizia-hero-bottom { display:flex; justify-content:space-between; gap:20px; padding:19px 0; border-top:1px solid rgba(255,255,255,.13); color:rgba(255,255,255,.43); font-size:9px; letter-spacing:1.5px; }
+.invizia-intro-section,.invizia-steps-section { padding:105px 0; }
+.invizia-site h2 { color:var(--iv-ink); font-family:Georgia,serif; font-size:clamp(34px,4vw,51px); line-height:1.14; letter-spacing:-1px; margin:0; }
+.invizia-eyebrow-center { text-align:center; }
+.invizia-section-copy { max-width:610px; margin:20px auto 0; color:var(--iv-muted); line-height:1.8; font-size:14px; }
+.invizia-features-section { padding:100px 0; background:#f8f6fa; }
+.invizia-section-heading { display:flex; justify-content:space-between; align-items:end; gap:30px; margin-bottom:48px; }
+.invizia-section-heading > p { max-width:310px; color:var(--iv-muted); line-height:1.8; font-size:13px; margin:0 0 5px; }
+.invizia-feature-card { position:relative; min-height:220px; height:100%; padding:30px; background:#fff; border:1px solid #eee8f2; transition:transform .2s ease, box-shadow .2s ease; }
+.invizia-feature-card:hover { transform:translateY(-5px); box-shadow:0 18px 35px rgba(42,25,60,.08); }
+.invizia-feature-icon { display:grid; place-items:center; width:43px; height:43px; margin-bottom:25px; color:#8b6a9d; background:#f4eff8; border-radius:12px; font-size:23px; }
+.invizia-feature-card h3,.invizia-step h3 { font-family:Georgia,serif; font-size:21px; color:var(--iv-ink); margin:0 0 11px; }
+.invizia-feature-card p,.invizia-step p { color:var(--iv-muted); font-size:12px; line-height:1.8; margin:0; }
+.invizia-feature-card > span { position:absolute; right:25px; top:27px; color:#c6b9ce; font-size:10px; letter-spacing:1px; }
+.invizia-steps-section { background:#fff; }
+.invizia-steps { margin-top:58px; }
+.invizia-step { padding:28px 24px; border-top:1px solid #d9c9a9; }
+.invizia-step > span { display:block; color:#a98650; font-family:Georgia,serif; font-size:34px; margin-bottom:24px; }
+.invizia-quote-section { padding:0 0 100px; }
+.invizia-quote-card { position:relative; overflow:hidden; padding:70px 30px; text-align:center; color:#fff; background:linear-gradient(120deg,#241536,#46305b); }
+.invizia-quote-card:before,.invizia-quote-card:after { content:"✧"; position:absolute; color:rgba(213,180,119,.25); font-size:140px; }
+.invizia-quote-card:before { left:5%; top:-20px; }.invizia-quote-card:after { right:5%; bottom:-65px; }
+.invizia-quote-card p { position:relative; z-index:1; font-family:Georgia,serif; font-size:clamp(32px,4vw,48px); line-height:1.2; margin:0 0 25px; }
+.invizia-quote-card p em { color:var(--iv-gold); }
+.invizia-quote-card > span { color:var(--iv-gold); font-size:9px; letter-spacing:3px; }
+.invizia-quote-spark { color:var(--iv-gold); margin-bottom:15px; }
+.invizia-contact-section { padding:0 0 90px; }
+.invizia-contact-card { display:flex; align-items:center; justify-content:space-between; gap:35px; padding:55px; background:#f5f0f8; border:1px solid #e9dfef; }
+.invizia-contact-card h2 { font-size:43px; }
+.invizia-contact-card p { max-width:480px; margin:18px 0 0; color:var(--iv-muted); font-size:13px; line-height:1.8; }
+.invizia-button-light { color:#fff; background:var(--iv-purple); white-space:nowrap; }
+.invizia-button-light:hover { color:#fff; }
+.invizia-button-light span { color:var(--iv-gold); }
+.invizia-contact-action { min-width:190px; }
+.invizia-contact-action small { display:block; max-width:220px; margin-top:12px; color:#8a8190; font-size:10px; line-height:1.5; }
+.invizia-footer { padding:25px 0; color:#81788a; background:#1c102d; }
+.invizia-footer .container { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.invizia-footer .invizia-brand { color:#fff; font-size:20px; }
+.invizia-footer .invizia-brand-mark { width:29px; height:29px; font-size:18px; }
+.invizia-footer .container > span { font-size:10px; }
+@media (max-width: 767.98px) {
+    .invizia-nav { flex-wrap:wrap; padding-bottom:20px; }
+    .invizia-nav-links { order:3; width:100%; justify-content:space-between; gap:12px; }
+    .invizia-nav-links a { font-size:11px; }
+    .invizia-nav-cta { padding:9px 11px; font-size:11px; }
+    .invizia-hero-row { padding:58px 0 30px; }
+    .invizia-visual { min-height:390px; margin-top:25px; }
+    .invizia-orbit { width:320px; height:320px; }
+    .invizia-orbit-two { width:265px; height:265px; }
+    .invizia-invite-card { transform:scale(.9) rotate(3deg); }
+    .invizia-tag-top { right:0; }.invizia-tag-bottom { left:0; }
+    .invizia-hero-bottom { flex-direction:column; font-size:8px; }
+    .invizia-intro-section,.invizia-steps-section { padding:75px 0; }
+    .invizia-features-section { padding:75px 0; }
+    .invizia-section-heading,.invizia-contact-card { display:block; }
+    .invizia-section-heading > p { margin-top:20px; }
+    .invizia-contact-card { padding:35px 25px; }
+    .invizia-contact-card h2 { font-size:36px; }
+    .invizia-contact-action { margin-top:28px; }
+    .invizia-footer .container { flex-direction:column; text-align:center; }
+}
+
+/* Invizia premium workflow and trust sections */
+.invizia-control-section { padding:105px 0; background:#f8f6fa; }
+.invizia-control-copy { margin-left:0; }
+.invizia-workflow-panel { padding:30px; color:#fff; background:linear-gradient(145deg,#21132f,#49345d); border:1px solid rgba(213,180,119,.45); box-shadow:0 28px 70px rgba(35,19,49,.18); }
+.invizia-workflow-head { display:flex; justify-content:space-between; align-items:center; color:rgba(255,255,255,.55); font-size:9px; letter-spacing:1.5px; }
+.invizia-live-dot { color:#c8e7c9; }
+.invizia-live-dot:before { content:""; display:inline-block; width:7px; height:7px; margin-right:8px; border-radius:50%; background:#82c88b; }
+.invizia-workflow-title { margin-top:35px; font-family:Georgia,serif; font-size:25px; }
+.invizia-workflow-title small { display:block; margin-top:5px; color:rgba(255,255,255,.48); font:10px Arial,sans-serif; letter-spacing:.5px; }
+.invizia-workflow-track { display:flex; gap:5px; height:8px; margin:25px 0 20px; overflow:hidden; border-radius:20px; background:rgba(255,255,255,.12); }
+.invizia-workflow-track span:first-child { width:85%; background:#85bd91; }.invizia-workflow-track span:nth-child(2) { width:10%; background:#d5b477; }.invizia-workflow-track span:nth-child(3) { flex:1; background:#c47b83; }
+.invizia-workflow-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.invizia-workflow-stats div { padding:15px; background:rgba(255,255,255,.07); }
+.invizia-workflow-stats strong,.invizia-workflow-stats b { display:block; }.invizia-workflow-stats strong { color:rgba(255,255,255,.55); font-size:10px; font-weight:400; }.invizia-workflow-stats b { margin-top:5px; color:#fff; font:27px Georgia,serif; }
+.invizia-workflow-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }.invizia-workflow-actions span { padding:10px 13px; border:1px solid rgba(213,180,119,.55); color:#e8d2a9; font-size:10px; }.invizia-workflow-panel > p { margin:15px 0 0; color:rgba(255,255,255,.35); font-size:9px; text-align:right; }
+.invizia-faq-section { padding:100px 0; background:#fff; }.invizia-faq-grid { margin-top:45px; }.invizia-faq-grid article { height:100%; padding:28px; border-top:1px solid #d5b477; background:#fbfafc; }.invizia-faq-grid article > span { color:#a98650; font:30px Georgia,serif; }.invizia-faq-grid h3 { margin:20px 0 10px; color:#30203d; font:21px Georgia,serif; }.invizia-faq-grid p { margin:0; color:#81788a; font-size:12px; line-height:1.8; }
+@media (max-width:767.98px) { .invizia-control-section,.invizia-faq-section { padding:70px 0; }.invizia-workflow-panel { padding:20px; }.invizia-workflow-stats { gap:6px; }.invizia-workflow-stats div { padding:10px; } }
